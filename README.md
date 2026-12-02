@@ -2,7 +2,7 @@
 # Deployment-and-configuration-of-a-Private-Cloud-in-AWS
 Ex.4 Deployment and configuration of a Private Cloud  in AWS
 
-Aim:
+## Aim:
 To set up of a Private Cloud  in AWS.
          Setting up of a private cloud in AWS:
 Setting up a private cloud within AWS, also known as a Virtual Private Cloud (VPC),
@@ -15,7 +15,7 @@ started by setting up your VPC in the AWS service console. Next, add resources t
 Amazon Elastic Compute Cloud (EC2) and Amazon Relational Database Service (RDS)
 instances. Finally, define how your VPCs communicate with each other across accounts,
 Availability Zones, or AWS Regions.
-Procedure:
+### Procedure:
 1. Plan Your VPC:
 ● Determine your needs:
 Define your use case, including application requirements, security needs, and
